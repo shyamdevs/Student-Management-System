@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+  
+
+</head>
+<body>
+    <%- include('navbar') -%>
+ 
+   <div class="main-wrapper">
+
+   
+    <section class="dashboard">
+      <h1>Dashboard</h1>
+      <p>Welcome back, Admin!</p>
+
+      <div class="card-grid">
+
+        <div class="stat-card">
+          <div class="icon-box yellow">
+            <i class="fa-solid fa-book-open"></i>
+          </div>
+
+          <div id="card-info">
+            <small>Total Students</small>
+            <h2 id="allstudents"></h2>
+            <a href="/students">View all students</a>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="icon-box purple">
+            <i class="fa-solid fa-book-open"></i>
+          </div>
+
+          <div id="card-info">
+            <small>Total Courses</small>
+            <h2 id="allcourses"> </h2>
+            <a href="/reports">View all courses</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+    <script src="../js/Dashboard.js"></script>
+</body>
+</html>

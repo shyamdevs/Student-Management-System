@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Course</title>
+    <link rel="stylesheet" href="../css/Addcourse.css">
+       
+
+</head>
+<body>
+ <%- include('navbar') -%>
+      <div class="page-wrapper">
+
+    <div class="form-card">
+
+      <div class="form-header">
+        <div>
+          <h2>Add New Course</h2>
+          <p>Fill in the details below to add a new course</p>
+        </div>
+
+        <button class="back-btn">
+          <a href="/reports">
+          <i class="fa-solid fa-arrow-left"></i>
+          Back to Courses</a>
+        </button>
+      </div>
+
+      <div class="section-title">
+        Course Information
+      </div>
+
+      <form class="course-form" action="coursename" method="post">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Course Code <span class="required">*</span></label>
+            <input type="text" placeholder="Enter course code" name="coursecode" required>
+          </div>
+
+          <div class="form-group">
+            <label>Course Name <span class="required">*</span></label>
+            <input  type="text" placeholder="Enter course name" name="coursename" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Duration <span class="required">*</span></label>
+          <input type="text" placeholder="Enter duration (e.g., 3 Years)" name="duration" required>
+        </div>
+
+        <div class="form-group">
+          <label>Description <span class="required">*</span></label>
+          <textarea placeholder="Enter course description" name="Description" required></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn reset-btn" type="reset">
+            Reset
+          </button>
+
+          <button class="btn save-btn" type="submit">
+            <i class="fa-solid fa-floppy-disk"></i>
+            Save Course
+          </button>
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
+    
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports</title>
+    <link rel="stylesheet" href="../css/reports.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <%- include('navbar') -%>
+      <div class="page-wrapper">
+
+    <div class="page-title">
+      <h2>Reports</h2>
+      <p>View and analyze student and academic data</p>
+    </div>
+
+    <div class="report-card">
+
+      <div class="card-header">
+        <div>
+          <h3>Total Students by Course</h3>
+          <p>Summary of total students enrolled in each course</p>
+        </div>
+
+        <div class="header-actions">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="searchReport" placeholder="Search course...">
+          </div>
+
+          <button class="export-btn">
+            <i class="fa-solid fa-download"></i>
+            Export Report
+          </button>
+        </div>
+      </div>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Course Code</th>
+              <th>Course Name</th>
+              <th>Total Students</th>
+              <th>Action </th>
+
+            </tr>
+          </thead>
+
+          <tbody id="reports">
+            <!-- Course report rows will be added here using JavaScript -->
+          </tbody>
+
+          <tfoot>
+            <tr>
+              <td colspan="3" class="total-label">Total</td>
+              <td>
+                <span class="student-count" id="grandTotal"> </span>
+              </td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="../js/reports.js"></script>
+    
+</body>
+</html>

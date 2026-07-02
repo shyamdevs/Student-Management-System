@@ -1,0 +1,277 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #f4f7fb;
+      color: #111827;
+      /* padding: 35px 18px; */
+    }
+
+    .page-wrapper {
+      width: 100%;
+      max-width: 1220px;
+      /* margin-top: 40px ; */
+
+    }
+
+    .form-card {
+      background: #ffffff;
+      /* border-radius: 14px;  */
+      border: 1px solid #e5e7eb;
+      box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+      overflow: hidden;
+    }
+
+    .form-header {
+      padding: 28px 32px;
+      border-bottom: 1px solid #e5e7eb;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .form-header h2 {
+      font-size: 26px;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 7px;
+    }
+
+    .form-header p {
+      font-size: 14px;
+      color: #64748b;
+    }
+    .back-btn a{
+      text-decoration: none;
+    }
+
+    .back-btn {
+      height: 42px;
+      padding: 0 18px;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: #2563eb;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      transition: 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background: #eff6ff;
+      border-color: #2563eb;
+    }
+
+    .student-form {
+      padding: 32px;
+    }
+
+    .section-title {
+      color: #2563eb;
+      font-size: 15px;
+      font-weight: 800;
+      margin-bottom: 22px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .form-section {
+      margin-bottom: 34px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .form-row.two-column {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .form-group {
+      margin-bottom: 24px;
+    }
+
+    .form-group.full-width {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 9px;
+    }
+
+    .required {
+      color: #dc2626;
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      height: 48px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      padding: 0 14px;
+      font-size: 14px;
+      outline: none;
+      background: #ffffff;
+      color: #111827;
+      transition: 0.3s ease;
+    }
+
+    .form-group input::placeholder {
+      color: #9ca3af;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus {
+      border-color: #2563eb;
+      box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+    }
+
+    .form-actions {
+      padding-top: 10px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 14px;
+      border-top: 1px solid #e5e7eb;
+      padding-top: 24px;
+    }
+
+    .btn {
+      height: 45px;
+      min-width: 115px;
+      border-radius: 8px;
+      border: none;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .reset-btn {
+      background: #ffffff;
+      color: #111827;
+      border: 1px solid #d1d5db;
+    }
+
+    .reset-btn:hover {
+      background: #f3f4f6;
+    }
+
+    .save-btn {
+      background: #2563eb;
+      color: #ffffff;
+      box-shadow: 0 10px 22px rgba(37, 99, 235, 0.25);
+    }
+
+    .save-btn:hover {
+      background: #1d4ed8;
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 992px) {
+      .form-row {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 24px 14px;
+      }
+
+      .form-header {
+        padding: 24px;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .form-header h2 {
+        font-size: 24px;
+      }
+
+      .back-btn {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .student-form {
+        padding: 24px;
+      }
+
+      .form-row,
+      .form-row.two-column {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .form-actions {
+        flex-direction: column;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 16px 10px;
+      }
+
+      .form-card {
+        border-radius: 12px;
+      }
+
+      .form-header {
+        padding: 22px 18px;
+      }
+
+      .form-header h2 {
+        font-size: 21px;
+      }
+
+      .form-header p {
+        font-size: 13px;
+      }
+
+      .student-form {
+        padding: 20px 18px;
+      }
+
+      .section-title {
+        font-size: 14px;
+      }
+
+      .form-group label,
+      .form-group input,
+      .form-group select,
+      .btn {
+        font-size: 13px;
+      }
+
+      .form-group input,
+      .form-group select {
+        height: 45px;
+      }
+    }

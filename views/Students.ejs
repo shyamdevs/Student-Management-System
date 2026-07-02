@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students </title>
+    <link rel="stylesheet" href="../css/Students.css">
+</head>
+<body>
+   <%- include('navbar') -%>
+     <div class="page-wrapper">
+
+    <div class="page-title">
+      <h2>Students</h2>
+
+      <div class="breadcrumb">
+        <a href="/dashboard">Dashboard</a>
+        <i class="fa-solid fa-angle-right"></i>
+        <span>Students</span>
+      </div>
+    </div>
+
+    <div class="student-card">
+
+      <div class="card-header">
+        <h3>All Students</h3>
+
+        <div class="header-actions">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="searchInput" placeholder="Search students...">
+          </div>
+
+          <a href="/addstudent" class="add-btn">
+            <i class="fa-solid fa-plus"></i>
+            Add Student
+          </a>
+        </div>
+      </div>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Course</th>
+              <th>Mobile</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+
+          <tbody id="students">
+            <!-- Student rows will be added here using JavaScript -->
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+
+  </div>
+    <script src="../js/Students.js"></script>
+</body>
+</html>

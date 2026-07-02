@@ -1,0 +1,330 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #f8fafc;
+      color: #111827;
+      /* padding: 30px 18px; */
+    }
+
+    .page-wrapper {
+      width: 100%;
+      max-width: 1180px;
+      margin: auto;
+    }
+
+    .page-title {
+      margin-bottom: 22px;
+    }
+
+    .page-title h2 {
+      font-size: 28px;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+
+    .page-title p {
+      color: #64748b;
+      font-size: 14px;
+    }
+
+    .report-card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 14px;
+      box-shadow: 0 18px 45px rgba(15, 23, 42, 0.07);
+      overflow: hidden;
+    }
+
+    .card-header {
+      padding: 24px 26px;
+      border-bottom: 1px solid #e5e7eb;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .card-header h3 {
+      font-size: 20px;
+      font-weight: 800;
+      color: #111827;
+      margin-bottom: 6px;
+    }
+
+    .card-header p {
+      font-size: 14px;
+      color: #64748b;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .search-box {
+      width: 270px;
+      height: 42px;
+      position: relative;
+    }
+
+    .search-box i {
+      position: absolute;
+      top: 50%;
+      left: 14px;
+      transform: translateY(-50%);
+      color: #94a3b8;
+      font-size: 14px;
+    }
+
+    .search-box input {
+      width: 100%;
+      height: 100%;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      padding: 0 14px 0 40px;
+      outline: none;
+      font-size: 14px;
+      transition: 0.3s ease;
+      background: #ffffff;
+    }
+
+    .search-box input:focus {
+      border-color: #2563eb;
+      box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+    }
+
+    .export-btn {
+      height: 42px;
+      padding: 0 18px;
+      border: none;
+      border-radius: 8px;
+      background: #2563eb;
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: 0.3s ease;
+      white-space: nowrap;
+    }
+
+    .export-btn:hover {
+      background: #1d4ed8;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(37, 99, 235, 0.25);
+    }
+
+    .table-container {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      min-width: 850px;
+      border-collapse: collapse;
+    }
+
+    thead {
+      background: #f8fafc;
+    }
+
+    th {
+      padding: 18px 22px;
+      text-align: left;
+      font-size: 14px;
+      color: #334155;
+      font-weight: 800;
+      border-bottom: 1px solid #e5e7eb;
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 18px 22px;
+      font-size: 14px;
+      color: #111827;
+      border-bottom: 1px solid #f1f5f9;
+      white-space: nowrap;
+    }
+
+    tbody tr {
+      transition: 0.25s ease;
+    }
+
+    tbody tr:hover {
+      background: #f8fbff;
+    }
+
+    .course-code {
+      font-weight: 800;
+      color: #2563eb;
+    }
+
+
+    
+.action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  outline: none;
+  padding: 9px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: 0.3s ease;
+}
+
+/* Edit Button */
+.edit-btn {
+  background: #eff6ff;
+  color: #2563eb;
+  border: 1px solid #93c5fd;
+}
+
+.edit-btn:hover {
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.25);
+  transform: translateY(-2px);
+}
+
+/* Delete Button */
+.delete-btn {
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fca5a5;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+  color: #ffffff;
+  box-shadow: 0 8px 18px rgba(220, 38, 38, 0.25);
+  transform: translateY(-2px);
+}
+
+.edit-btn:active,
+.delete-btn:active {
+  transform: scale(0.96);
+}
+
+    .student-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 58px;
+      height: 30px;
+      padding: 0 12px;
+      border-radius: 30px;
+      background: #eff6ff;
+      color: #2563eb;
+      font-weight: 800;
+    }
+
+    tfoot {
+      background: #f8fafc;
+    }
+
+    tfoot td {
+      font-weight: 900;
+      color: #0f172a;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    .total-label {
+      text-align: right;
+    }
+
+    .empty-message {
+      text-align: center;
+      padding: 45px 20px;
+      color: #64748b;
+      font-size: 15px;
+    }
+
+    /* Tablet */
+    @media (max-width: 768px) {
+      body {
+        padding: 24px 14px;
+      }
+
+      .page-title h2 {
+        font-size: 25px;
+      }
+
+      .card-header {
+        padding: 20px;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .header-actions {
+        width: 100%;
+      }
+
+      .search-box {
+        width: 100%;
+      }
+
+      .export-btn {
+        width: 100%;
+        justify-content: center;
+      }
+
+      th,
+      td {
+        padding: 16px 18px;
+      }
+    }
+
+    /* Mobile */
+    @media (max-width: 480px) {
+      body {
+        padding: 16px 10px;
+      }
+
+      .report-card {
+        border-radius: 12px;
+      }
+
+      .page-title h2 {
+        font-size: 22px;
+      }
+
+      .page-title p,
+      .card-header p {
+        font-size: 13px;
+      }
+
+      .card-header h3 {
+        font-size: 18px;
+      }
+
+      .search-box input,
+      .export-btn,
+      th,
+      td {
+        font-size: 13px;
+      }
+    }
